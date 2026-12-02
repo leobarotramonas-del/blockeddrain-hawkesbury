@@ -2095,5 +2095,118 @@
     "image": "/images/blog-w06-05-3-featured.webp",
     "width": 800,
     "height": 800
+  },
+  {
+    "site": 4,
+    "category": "Stormwater drains",
+    "serviceSlug": "blocked-stormwater-drains",
+    "photo": "blog-content/week-07/windsor-pit.svg",
+    "seoTitle": "Windsor Stormwater Pit Overflow | Trace the Outlet",
+    "description": "A Windsor stormwater pit overflows while a downpipe runs? See how to distinguish a full pit from a blocked outlet and what should be traced before jetting.",
+    "imageAlt": "Diagram of a downpipe feeding a pit with a restricted buried outlet",
+    "caption": "The downpipe may be delivering water normally while the pit outlet is restricted.",
+    "introduction": "<p>If a Windsor stormwater pit overflows whenever a downpipe discharges into it, the first question is whether the pit outlet can carry that flow away. Leaves at the grate may be visible, but a buried outlet, shared downstream pipe or poor fall can cause the same overflow. Keep clear of floodwater near electricity, record which pits rise together and have the outlet traced before choosing a repair.</p>",
+    "takeaways": [
+      "A running downpipe does not prove the downpipe is blocked.",
+      "Compare pit inflow with the rate at which water leaves.",
+      "Several rising pits point toward a shared downstream restriction.",
+      "Ask for the outlet route before excavation or repeated jetting."
+    ],
+    "faqs": [
+      [
+        "Can a clear downpipe still flood a pit?",
+        "Yes. Water can enter faster than a restricted outlet carries it away."
+      ],
+      [
+        "Should I remove a heavy pit lid?",
+        "No. Leave heavy, bolted or flooded covers to a professional."
+      ],
+      [
+        "Can leaves at the grate be the whole problem?",
+        "Yes, if they obstruct inflow, but a full pit suggests more to assess."
+      ],
+      [
+        "Why do two pits overflow together?",
+        "They may share a blocked downstream line."
+      ],
+      [
+        "Could the outlet have poor fall?",
+        "Yes. A level or sagging section may retain water after clearing."
+      ],
+      [
+        "Will jetting solve every stormwater fault?",
+        "It can clear loose debris but not repair a collapsed or badly graded pipe."
+      ],
+      [
+        "What can a camera show?",
+        "Accessible footage may show silt, roots, joints, damage or standing water."
+      ],
+      [
+        "Can I divert the downpipe temporarily?",
+        "Ask a professional before changing discharge; uncontrolled runoff can cause damage."
+      ],
+      [
+        "What should I record during rain?",
+        "Which downpipe runs, which pit rises first and how long water remains afterward."
+      ],
+      [
+        "When is excavation justified?",
+        "After the fault location and repair scope are supported by inspection evidence."
+      ]
+    ],
+    "body": "<h2 id=\"watch-the-pit-and-downpipe-as-separate-parts\">Watch the pit and downpipe as separate parts</h2><p>A downpipe carries roof water into a stormwater system. If water enters the pit freely while the pit level rises, the inlet may be working and the outlet may be restricted. If water spills before entering, the grate or inlet could be obstructed. Photograph the flow from a safe dry position during rain. Do not stand over an open pit or remove a heavy cover. The pattern matters because changing a downpipe will not repair a blocked pipe below the pit.</p><h2 id=\"compare-nearby-pits-and-drains\">Compare nearby pits and drains</h2><p>Note whether another yard pit, driveway drain or downpipe begins to hold water at the same time. Two points rising together can indicate a common line downstream, though the route must be confirmed. If only one pit remains full after rain, its outlet or pit level deserves closer attention. Ask whether the property has a drainage plan or previous repair record. On a large or older block, visible fixtures may join at unexpected points, so avoid assuming the nearest drain is the destination.</p><h2 id=\"clear-surface-debris-safely\">Clear surface debris safely</h2><p>When rain has eased, remove loose leaves and litter from an accessible grate if safe. Keep debris from falling into the pit. Do not pour drain cleaner or push a rod into an unknown buried line. If the pit drains normally after simple surface cleaning, monitor it in the next rain. If it fills from below or stays full between storms, surface cleaning did not resolve the cause. Note whether the outlet is visible without entering the pit.</p><h2 id=\"trace-and-inspect-the-outlet-before-repair\">Trace and inspect the outlet before repair</h2><p>A drain specialist can identify accessible points, trace the line and decide whether jetting, camera inspection or a pit check is appropriate. Jetting can remove silt and loose matter; a camera after clearing may show a displaced joint, roots, a crack or persistent standing water. Ask for the fault location and what the footage actually supports. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> applies to regulated work.</p><h2 id=\"understand-the-broader-stormwater-options\">Understand the broader stormwater options</h2><p>Anton’s Plumbing & Gas explains <a href=\"https://antonsplumbingandgas.com.au/blocked-stormwater-pipe-solutions-for-better-home-drainage/\">blocked stormwater pipe options</a> across Sydney. For this Windsor property, the local Hawkesbury stormwater service remains the primary repair path. If the pit has a damaged outlet, a new grate alone will not fix it. If the pipe is sound but the pit sits below its intended outlet level, another jet may also fail. The quote should state which condition was found.</p><h2 id=\"request-a-flow-test-and-reinstatement-scope\">Request a flow test and reinstatement scope</h2><p>A useful quote separates pit cleaning, pipe clearing and permanent repair. If paving or soil must be opened, ask where, why and who will restore it. Following the work, request a controlled flow test and note whether the pit empties in a reasonable way, rather than relying only on a clear camera image. Keep photos or footage for future storms. A second overflow after cleaning is a reason to reassess pipe condition and fall, not automatically repeat the same work.</p>",
+    "conclusion": "A pit that overflows while a downpipe runs often needs its outlet route assessed. Record the rain pattern and ask for a finding tied to the buried line before paying for excavation.",
+    "ctaAnchor": "Windsor blocked stormwater drain service",
+    "ctaTail": "Tell Blocked Drains Hawkesbury which pit rises first and whether it empties after the rain.",
+    "check": [
+      "Rain pattern",
+      "Does water fail to enter the pit, or does the pit fill while the downpipe is running?"
+    ],
+    "id": "W07-05-1",
+    "title": "A Windsor Stormwater Pit Overflows While the Downpipe Runs: Where Is the Restriction?",
+    "slug": "a-windsor-stormwater-pit-overflows-while-the-downpipe-runs-where-is-the-restriction",
+    "date": "2026-12-02",
+    "updatedDate": "2026-12-02",
+    "indexPath": "/blog",
+    "path": "/blog/a-windsor-stormwater-pit-overflows-while-the-downpipe-runs-where-is-the-restriction",
+    "service": "/services/blocked-stormwater-drains",
+    "serviceURL": "/services/blocked-stormwater-drains",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "watch-the-pit-and-downpipe-as-separate-parts",
+        "label": "Watch the pit and downpipe as separate parts"
+      },
+      {
+        "depth": 2,
+        "id": "compare-nearby-pits-and-drains",
+        "label": "Compare nearby pits and drains"
+      },
+      {
+        "depth": 2,
+        "id": "clear-surface-debris-safely",
+        "label": "Clear surface debris safely"
+      },
+      {
+        "depth": 2,
+        "id": "trace-and-inspect-the-outlet-before-repair",
+        "label": "Trace and inspect the outlet before repair"
+      },
+      {
+        "depth": 2,
+        "id": "understand-the-broader-stormwater-options",
+        "label": "Understand the broader stormwater options"
+      },
+      {
+        "depth": 2,
+        "id": "request-a-flow-test-and-reinstatement-scope",
+        "label": "Request a flow test and reinstatement scope"
+      }
+    ],
+    "words": 875,
+    "image": "/images/blog-w07-05-1-featured.webp",
+    "width": 960,
+    "height": 560
   }
 ]
