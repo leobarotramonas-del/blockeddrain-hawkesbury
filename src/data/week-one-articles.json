@@ -2208,5 +2208,118 @@
     "image": "/images/blog-w07-05-1-featured.webp",
     "width": 960,
     "height": 560
+  },
+  {
+    "site": 4,
+    "category": "Blocked drains",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": 51,
+    "seoTitle": "Richmond Sewer Smell at Inspection Opening | Checks",
+    "description": "Sewer odour near a Richmond inspection opening? Learn how to record when it occurs and how a drain inspection separates a lid seal, vent issue or blockage.",
+    "imageAlt": "Drain pipe repair at an outdoor access area",
+    "caption": "The smell location is a clue; the opening, vent and drain each need separate checks.",
+    "introduction": "<p>A sewer smell near a Richmond inspection opening can come from a damaged or poorly seated cap, a nearby vent path or a drain condition that needs investigation. Do not open the inspection point to sniff inside. Keep people away if sewage is spilling and note whether the odour appears after flushing, rain or at certain times. A drain specialist can check the accessible opening and decide whether a camera inspection is warranted.</p>",
+    "takeaways": [
+      "Do not remove an inspection cap to investigate odour.",
+      "Record rain, fixture use and any slow drains.",
+      "Photograph cracks, gaps or staining around the opening.",
+      "Escalate promptly if sewage is surfacing or entering the home."
+    ],
+    "faqs": [
+      [
+        "Can a loose cap release sewer odour?",
+        "Yes. A damaged or unsealed inspection opening can allow gas to escape."
+      ],
+      [
+        "Does a smell prove a blockage?",
+        "No. A seal or vent issue can also cause odour."
+      ],
+      [
+        "Could rain change the smell?",
+        "Yes. Wet ground or stormwater may change how an existing fault is noticed."
+      ],
+      [
+        "Should I pour cleaner into the opening?",
+        "No. That can create hazards and will not diagnose the source."
+      ],
+      [
+        "Can a camera find a smell leak?",
+        "It can show internal drain conditions, but an external cap or vent also needs inspection."
+      ],
+      [
+        "What if fixtures drain normally?",
+        "Normal drainage does not rule out an opening or vent defect."
+      ],
+      [
+        "What if sewage appears at the cap?",
+        "Avoid contact and arrange urgent drainage help."
+      ],
+      [
+        "Could a nearby gully be the source?",
+        "Yes. The first odour location may not be the actual escape point."
+      ],
+      [
+        "Who should check the drain?",
+        "Use a suitably licensed drainer for regulated drainage work."
+      ],
+      [
+        "What details should I record?",
+        "Odour timing, weather, affected fixtures and any visible water or staining."
+      ]
+    ],
+    "body": "<h2 id=\"locate-the-smell-without-opening-the-drain\">Locate the smell without opening the drain</h2><p>From a safe position, note whether the strongest odour is at the inspection cap, a nearby gully, a vent terminal or a wall penetration. Wind can move a smell several metres, so the apparent location is not proof. Photograph the cap and its surrounds, including cracked paving or stains. Keep children and pets away from any exposed sewage. Do not pry a cap open; the opening may release gas or wastewater and may be difficult to reseal.</p><h2 id=\"record-the-pattern-across-weather-and-fixtures\">Record the pattern across weather and fixtures</h2><p>Write down whether the smell appears after a toilet flush, a long shower, heavy laundry use, rain or a period of disuse. Check whether drains are slow or gurgling and whether water rises at any gully. A blockage often has flow symptoms, but not always at first. A gap in a cap or vent may produce odour while fixtures still drain. This timing helps a specialist plan the inspection before cleaning or jetting is proposed.</p><h2 id=\"check-the-opening-and-nearby-fittings\">Check the opening and nearby fittings</h2><p>A licensed drainer can inspect the cap, its seating surface and accessible connections for gaps or damage. They can also consider nearby overflow relief gullies and vent routes. If there is sewage staining or wet ground, the scope may extend to the buried line. A replacement cap must match the opening and seal correctly. Covering it with soil, tape or silicone may hide a fault and impede necessary access.</p><h2 id=\"use-a-camera-when-the-pipe-condition-matters\">Use a camera when the pipe condition matters</h2><p>If there are slow fixtures, recurrent odour, wet ground or suspicion of a damaged line, a <a href=\"https://blockeddrainshawkesbury.com.au/services/cctv-drain-inspections\">CCTV drain inspection</a> can document internal obstructions or defects. A camera cannot by itself prove that an external lid is gas-tight, so the inspection plan should cover both. Anton’s Plumbing & Gas has a broader <a href=\"https://antonsplumbingandgas.com.au/service/blocked-drain/\">blocked drains service</a> for Sydney; this Richmond article focuses on the local inspection opening.</p><h2 id=\"ask-for-the-finding-and-repair-boundary\">Ask for the finding and repair boundary</h2><p>The drainer should explain whether the immediate issue is a cap seal, venting arrangement, pipe defect or blockage. Ask for footage or photos if a camera is used, and for the defect location before excavation is suggested. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">licensing guidance</a> covers sanitary drainage work. If a shared or boundary line may be involved, clarify responsibility with the property owner or relevant utility before altering it.</p><h2 id=\"check-that-the-odour-does-not-recur\">Check that the odour does not recur</h2><p>After a cap or drain repair, confirm the opening is secure and no sewage is escaping. Observe the area through ordinary fixture use and the next wet-weather period, without deliberately flooding drains. Keep the inspection record and repair location for future work. If the smell returns with no flow problem, report that pattern; it may warrant a vent or other source investigation rather than repeated clearing of a pipe that was not blocked.</p>",
+    "conclusion": "A smell near an inspection opening does not identify the fault. Keep the cap closed, document the timing and have the opening and drain assessed in the right order.",
+    "ctaAnchor": "Richmond CCTV drain inspections",
+    "ctaTail": "Tell Blocked Drains Hawkesbury whether the smell follows flushing, rain or visible wastewater.",
+    "check": [
+      "Odour log",
+      "Record the smell location, timing, weather and any slow or gurgling fixtures."
+    ],
+    "id": "W07-05-2",
+    "title": "A Richmond Sewer Smells Near the Inspection Opening: Vent, Seal or Blockage?",
+    "slug": "a-richmond-sewer-smells-near-the-inspection-opening-vent-seal-or-blockage",
+    "date": "2026-12-04",
+    "updatedDate": "2026-12-04",
+    "indexPath": "/blog",
+    "path": "/blog/a-richmond-sewer-smells-near-the-inspection-opening-vent-seal-or-blockage",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "locate-the-smell-without-opening-the-drain",
+        "label": "Locate the smell without opening the drain"
+      },
+      {
+        "depth": 2,
+        "id": "record-the-pattern-across-weather-and-fixtures",
+        "label": "Record the pattern across weather and fixtures"
+      },
+      {
+        "depth": 2,
+        "id": "check-the-opening-and-nearby-fittings",
+        "label": "Check the opening and nearby fittings"
+      },
+      {
+        "depth": 2,
+        "id": "use-a-camera-when-the-pipe-condition-matters",
+        "label": "Use a camera when the pipe condition matters"
+      },
+      {
+        "depth": 2,
+        "id": "ask-for-the-finding-and-repair-boundary",
+        "label": "Ask for the finding and repair boundary"
+      },
+      {
+        "depth": 2,
+        "id": "check-that-the-odour-does-not-recur",
+        "label": "Check that the odour does not recur"
+      }
+    ],
+    "words": 840,
+    "image": "/images/blog-w07-05-2-featured.webp",
+    "width": 640,
+    "height": 854
   }
 ]
