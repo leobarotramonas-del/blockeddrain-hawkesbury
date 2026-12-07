@@ -2321,5 +2321,118 @@
     "image": "/images/blog-w07-05-2-featured.webp",
     "width": 640,
     "height": 854
+  },
+  {
+    "site": 4,
+    "category": "CCTV drain inspections",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": 50,
+    "seoTitle": "Pitt Town Cracked Drain Pipe | Repair Decision",
+    "description": "A Pitt Town drain camera shows a cracked pipe but water still flows. Learn which footage, measurements and site details support a repair decision.",
+    "imageAlt": "Drainage pipe junction exposed for repair",
+    "caption": "A flowing pipe may still need repair when a crack is worsening or leaking.",
+    "introduction": "<p>A Pitt Town drain pipe can still carry water even when camera footage shows a crack. The repair decision depends on the crack’s location, extent, leakage, movement, repeated blockage and the pipe’s surroundings. Ask the camera operator for clear footage and a measured location before approving excavation or relining. Flow on the inspection day does not prove the pipe is sound.</p>",
+    "takeaways": [
+      "Keep the complete camera footage and measured fault location.",
+      "Ask whether the crack leaks, admits roots or has changed pipe shape.",
+      "Compare monitoring with repair using the property’s actual symptoms.",
+      "Clarify access and responsibility before ground is disturbed."
+    ],
+    "faqs": [
+      [
+        "Does water flowing mean no repair is needed?",
+        "No. A crack can progress or leak while the pipe still flows."
+      ],
+      [
+        "Can a camera prove a pipe is leaking?",
+        "It shows the interior; additional assessment may be needed to prove leakage."
+      ],
+      [
+        "Do roots matter?",
+        "Root entry can indicate an opening and raise blockage risk."
+      ],
+      [
+        "Should every crack be relined?",
+        "No. Suitability depends on shape, access, connections and defect extent."
+      ],
+      [
+        "When is excavation considered?",
+        "When the defect or access makes a local physical repair the better option."
+      ],
+      [
+        "What should footage include?",
+        "The fault, distance, orientation and usable reference points."
+      ],
+      [
+        "Could the crack belong to Sydney Water?",
+        "Responsibility depends on the fault location and connection arrangement."
+      ],
+      [
+        "Can I wait and monitor?",
+        "Sometimes, if symptoms and defect condition support a documented review plan."
+      ],
+      [
+        "Will jetting repair a crack?",
+        "No. Cleaning removes deposits but does not restore pipe structure."
+      ],
+      [
+        "What should the quote state?",
+        "The fault location, method, inclusions, access and completion checks."
+      ]
+    ],
+    "body": "<h2 id=\"read-the-footage-in-context\">Read the footage in context</h2><p>Ask to see the full camera run, not only one still image. The operator should identify the pipe material, direction of travel, distance to the crack and the nearest reliable access point. Note whether the crack is longitudinal, circumferential or associated with a displaced joint. Camera distance is an estimate until it is tied to a physical location. A clear description helps compare future inspections if monitoring is reasonable.</p><h2 id=\"check-for-consequences-beyond-current-flow\">Check for consequences beyond current flow</h2><p>A pipe may still drain while a crack admits roots, releases wastewater or allows soil to move. Record repeated blockages, wet ground, odour, subsidence or a change in pipe shape. These symptoms make a stronger case for prompt repair than a stable hairline mark without related evidence. The camera sees the inside of the pipe; it cannot by itself establish every condition in the surrounding soil. Ask whether another test is needed before recommending the method.</p><h2 id=\"compare-monitoring-and-repair\">Compare monitoring and repair</h2><p>Monitoring can be sensible when the line is functioning and the defect is minor and well located, provided the owner knows what change would trigger work. Repair becomes more pressing if there is leakage, a significant opening, root entry, deformation or repeated loss of flow. Put the decision in writing with a review date or trigger rather than relying on memory. The <a href=\"https://blockeddrainshawkesbury.com.au/services/cctv-drain-inspections\">Pitt Town drain camera service</a> can document the defect before a repair quote is prepared.</p><h2 id=\"choose-a-method-that-fits-the-defect\">Choose a method that fits the defect</h2><p>Relining needs a suitable pipe shape, access and a plan for branches and junctions. Local excavation may be more direct for a short collapsed or displaced section. Cleaning or jetting may restore flow through deposits, but it cannot close a crack. Ask what work is included, how the pipe will remain connected and what inspection will verify the finished repair. The cheapest metre rate is not enough information to choose a method.</p><h2 id=\"clarify-ownership-and-approvals\">Clarify ownership and approvals</h2><p>Responsibility for a wastewater blockage or repair depends on where the fault sits. <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">Sydney Water explains the private and utility-side distinction</a>; the exact boundary needs checking for the property. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">drainage licensing guidance</a> covers regulated drain work. Obtain any needed owner or neighbour access before excavation. A camera report with location evidence helps avoid work on a pipe that is outside the assumed responsibility.</p><h2 id=\"preserve-the-inspection-record\">Preserve the inspection record</h2><p>Keep the footage, stills, access point, measured distance and written recommendation with the property records. If repair is deferred, note what to watch for and who will review it. If work proceeds, request a completion camera pass where accessible, including junctions and the original defect location. That evidence is more useful than a verbal statement that water ran through on the day.</p>",
+    "conclusion": "A flowing drain can still have a meaningful crack. Use clear location and condition evidence to decide whether to monitor, repair locally or plan a broader intervention.",
+    "ctaAnchor": "Pitt Town CCTV drain inspection",
+    "ctaTail": "Tell Blocked Drains Hawkesbury whether the line has blocked or leaked before.",
+    "check": [
+      "Defect evidence",
+      "Is the crack located, are roots or leakage visible, and have symptoms recurred?"
+    ],
+    "id": "W07-05-3",
+    "title": "A Pitt Town Drain Camera Shows a Cracked Pipe but Water Still Flows: When Is Repair Needed?",
+    "slug": "a-pitt-town-drain-camera-shows-a-cracked-pipe-but-water-still-flows-when-is-repair-needed",
+    "date": "2026-12-07",
+    "updatedDate": "2026-12-07",
+    "indexPath": "/blog",
+    "path": "/blog/a-pitt-town-drain-camera-shows-a-cracked-pipe-but-water-still-flows-when-is-repair-needed",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "read-the-footage-in-context",
+        "label": "Read the footage in context"
+      },
+      {
+        "depth": 2,
+        "id": "check-for-consequences-beyond-current-flow",
+        "label": "Check for consequences beyond current flow"
+      },
+      {
+        "depth": 2,
+        "id": "compare-monitoring-and-repair",
+        "label": "Compare monitoring and repair"
+      },
+      {
+        "depth": 2,
+        "id": "choose-a-method-that-fits-the-defect",
+        "label": "Choose a method that fits the defect"
+      },
+      {
+        "depth": 2,
+        "id": "clarify-ownership-and-approvals",
+        "label": "Clarify ownership and approvals"
+      },
+      {
+        "depth": 2,
+        "id": "preserve-the-inspection-record",
+        "label": "Preserve the inspection record"
+      }
+    ],
+    "words": 800,
+    "image": "/images/blog-w07-05-3-featured.webp",
+    "width": 640,
+    "height": 854
   }
 ]
