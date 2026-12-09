@@ -2434,5 +2434,118 @@
     "image": "/images/blog-w07-05-3-featured.webp",
     "width": 640,
     "height": 854
+  },
+  {
+    "site": 4,
+    "category": "Stormwater drainage",
+    "serviceSlug": "blocked-stormwater-drains",
+    "photo": "blog-content/week-08/wednesday-5-diagram.svg",
+    "seoTitle": "Wilberforce Driveway Drain Ponds | Trace the Outlet",
+    "description": "A Wilberforce driveway channel drain still ponds after clearing? Trace the outlet, test the fall and find out when a camera inspection is useful.",
+    "imageAlt": "Illustrative decision diagram for driveway channel drainage",
+    "caption": "Illustration: record the flow path and have a licensed professional confirm the cause.",
+    "introduction": "<p>If a Wilberforce driveway channel drain still holds water after leaves and silt are removed, check where its outlet leads before clearing the grate again. A blocked outlet pipe, poor fall, filled pit or disconnected run can all leave the channel ponding. Keep cars away from any unstable cover and note how long water remains after rain. A drainage inspection can trace the route and locate the restriction.</p>",
+    "takeaways": [
+      "Clear surface debris without entering a pit or pipe.",
+      "Find the outlet path rather than assuming the grate is blocked.",
+      "Record whether ponding occurs only during rain or persists afterwards.",
+      "Use inspection evidence before proposing excavation."
+    ],
+    "faqs": [
+      [
+        "Why does a clear channel still hold water?",
+        "The outlet, pit or pipe fall may be limiting drainage."
+      ],
+      [
+        "Can I lift the grate?",
+        "Only if it is safe and designed for ordinary access; avoid heavy or unstable covers."
+      ],
+      [
+        "Where does the pipe lead?",
+        "It may reach a pit, another pipe or an approved discharge point; trace it."
+      ],
+      [
+        "Is a little standing water normal?",
+        "Some channels retain a small amount, but persistent ponding needs assessment."
+      ],
+      [
+        "Will jetting fix a flat pipe?",
+        "No. Cleaning does not change the pipe grade."
+      ],
+      [
+        "Could the pit be full of silt?",
+        "Yes. Debris can block the outlet below a clean-looking grate."
+      ],
+      [
+        "Should I dig beside the driveway?",
+        "No. Locate the line and other services before excavation."
+      ],
+      [
+        "Can a camera find the blockage?",
+        "It may show an accessible pipe defect or restriction after cleaning."
+      ],
+      [
+        "What if water runs toward the house?",
+        "Keep the path clear and arrange prompt drainage assessment."
+      ],
+      [
+        "What should the quote include?",
+        "The fault location, cleaning or repair method, access and reinstatement."
+      ]
+    ],
+    "body": "<h2 id=\"start-at-the-channel-but-look-downstream\">Start at the channel but look downstream</h2><p>Lift only a grate intended for safe owner access and remove loose surface debris with gloves. Do not reach into a deep pit or put a hand into an unseen pipe. Observe whether the channel has a visible outlet and whether water sits above or below it. A clean opening can still lead to a silted pit or blocked underground run. Photograph the channel, adjoining paving and any nearby pit. These details help a drainage specialist plan access without guessing where the pipe runs.</p><h2 id=\"map-the-drainage-route\">Map the drainage route</h2><p>A driveway channel may connect to a private stormwater pit, a pipe along the property, or another approved discharge point. Look for visible pits and downpipes, but do not assume every inlet joins the same line. Ask for any drainage plan from the owner or builder. A contractor can trace the outlet using a camera, locator or controlled water test when appropriate. The aim is to identify where the water should go and where flow stops, not to dig wherever the surface looks wettest.</p><h2 id=\"separate-overload-from-a-persistent-fault\">Separate overload from a persistent fault</h2><p>During heavy rain, water may reach the channel faster than the outlet can carry it; persistent water after rain suggests an additional issue. Note the rainfall timing, water depth and how long the channel remains full. If a nearby pit is also high, the restriction may be downstream. If only the driveway channel ponds, its short outlet or grade may need attention. Avoid claiming that one wet day proves a broken pipe. A repeat pattern and inspection findings support a better repair decision.</p><h2 id=\"inspect-and-clean-with-a-purpose\">Inspect and clean with a purpose</h2><p>The <a href=\"https://blockeddrainshawkesbury.com.au/services/blocked-stormwater-drains\">Wilberforce stormwater drainage service</a> can clear accessible silt and assess the outlet. A camera may need the pipe cleaned first to show its condition. Jetting can remove material but cannot reverse a flat or collapsed pipe. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licence guidance</a> applies to regulated drainage work. Ask the contractor to show the location of any obstruction or defect and what the proposed method will change.</p><h2 id=\"compare-a-local-repair-with-wider-work\">Compare a local repair with wider work</h2><p>A short blocked connection may need cleaning or a targeted repair. A pipe with inadequate fall, repeated settlement or a damaged pit may require a different scope. Before approving excavation, ask for the fault location, pipe depth, nearby services, access under paving and reinstatement. Check whether the outlet point itself remains usable. Replacing the channel grate alone does not solve a blocked buried outlet. A good quote should explain what evidence supports the repair and which sections have not been inspected.</p><h2 id=\"verify-flow-and-keep-the-location-record\">Verify flow and keep the location record</h2><p>After clearing or repair, ask for a controlled flow check from the channel through the identified outlet. The contractor should confirm that no other connected inlet was obstructed during the work. Keep photos of the route, the inspection finding and any repaired section under the driveway. Monitor the next rainfall rather than assuming an empty channel immediately after cleaning proves the whole system is sound. If ponding returns, the route record shortens the next investigation.</p>",
+    "conclusion": "A clear grate is only the beginning. Trace the outlet and distinguish silt, a blocked run and poor fall before selecting a repair.",
+    "ctaAnchor": "Wilberforce stormwater drain inspection",
+    "ctaTail": "Tell Blocked Drains Hawkesbury how long the driveway channel stays full after rain.",
+    "check": [
+      "Outlet route",
+      "Which pit or outlet receives this channel, and where does flow stop?"
+    ],
+    "id": "W08-05-2",
+    "title": "A Wilberforce Driveway Channel Drain Still Ponds After Clearing: Where Does the Outlet Go?",
+    "slug": "a-wilberforce-driveway-channel-drain-still-ponds-after-clearing-where-does-the-outlet-go",
+    "date": "2026-12-09",
+    "updatedDate": "2026-12-09",
+    "indexPath": "/blog",
+    "path": "/blog/a-wilberforce-driveway-channel-drain-still-ponds-after-clearing-where-does-the-outlet-go",
+    "service": "/services/blocked-stormwater-drains",
+    "serviceURL": "/services/blocked-stormwater-drains",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "start-at-the-channel-but-look-downstream",
+        "label": "Start at the channel but look downstream"
+      },
+      {
+        "depth": 2,
+        "id": "map-the-drainage-route",
+        "label": "Map the drainage route"
+      },
+      {
+        "depth": 2,
+        "id": "separate-overload-from-a-persistent-fault",
+        "label": "Separate overload from a persistent fault"
+      },
+      {
+        "depth": 2,
+        "id": "inspect-and-clean-with-a-purpose",
+        "label": "Inspect and clean with a purpose"
+      },
+      {
+        "depth": 2,
+        "id": "compare-a-local-repair-with-wider-work",
+        "label": "Compare a local repair with wider work"
+      },
+      {
+        "depth": 2,
+        "id": "verify-flow-and-keep-the-location-record",
+        "label": "Verify flow and keep the location record"
+      }
+    ],
+    "words": 867,
+    "image": "/images/blog-w08-05-2-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
