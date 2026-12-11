@@ -2654,5 +2654,118 @@
     "width": 800,
     "height": 1067,
     "words": 731
+  },
+  {
+    "site": 4,
+    "category": "CCTV drain inspections",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": "blog-content/week-08/friday-5-diagram.svg",
+    "seoTitle": "Richmond Sewer Camera Cannot Reach Fault | Next Step",
+    "description": "A Richmond sewer camera stops before the suspected fault? Find out what blocked the view and what to clear before a useful reinspection.",
+    "imageAlt": "Illustrative CCTV drain inspection obstruction sequence",
+    "caption": "Illustration: record where the camera stopped before choosing the next access step.",
+    "introduction": "<p>If a Richmond sewer camera cannot reach the suspected fault, its footage has not confirmed what lies beyond the stop point. The camera may meet standing water, heavy debris, roots, a tight bend or a damaged section. Ask the contractor to record the distance and access point, then decide whether clearing, another entry point or a repair is needed before reinspection. Do not approve a distant excavation based on an incomplete camera run.</p>",
+    "takeaways": [
+      "An incomplete camera run does not diagnose the unseen section.",
+      "Record the entry point, distance and visible obstruction.",
+      "Clear only what can be safely and appropriately cleared.",
+      "Reinspect from a suitable access point before choosing a major repair."
+    ],
+    "faqs": [
+      [
+        "Does a stopped camera prove a collapsed pipe?",
+        "No. It may meet debris, roots, water or a bend."
+      ],
+      [
+        "Should the line be jetted first?",
+        "That depends on the visible condition and safe access."
+      ],
+      [
+        "Can another access point help?",
+        "Yes, a different direction may reveal the unseen section."
+      ],
+      [
+        "What distance should the report include?",
+        "The measured distance from the stated entry point to the stop."
+      ],
+      [
+        "Can a locator mark the camera head?",
+        "Often, if the equipment and access allow it."
+      ],
+      [
+        "What if the camera is under water?",
+        "The view may be limited until the flow or blockage is addressed."
+      ],
+      [
+        "Should I approve excavation now?",
+        "Ask what evidence locates the fault and supports the opening."
+      ],
+      [
+        "Will a second camera run cost more?",
+        "Confirm the scope and price before further work."
+      ],
+      [
+        "Who owns a sewer blockage?",
+        "Responsibility depends on the location and network boundary."
+      ],
+      [
+        "What should the final report show?",
+        "The inspected length, limits, defect location and recommended next step."
+      ]
+    ],
+    "body": "<h2 id=\"read-the-limit-of-the-first-inspection\">Read the limit of the first inspection</h2><p>Ask for the video or stills, the access opening used and the camera distance at the stop. A technician may have seen roots or a mass of debris before the picture disappeared; that is different from seeing a broken pipe. If the view is submerged, the line may be backed up rather than physically closed at the camera head. Describe the visible evidence separately from any suspected fault further along.</p><h2 id=\"decide-whether-clearing-is-appropriate\">Decide whether clearing is appropriate</h2><p>If loose material blocks the view, a suitable clean followed by another camera pass may expose the pipe wall. Jetting is not always the next step: pipe condition, access and risk to a fragile section matter. Roots may be cut to restore a view, but the entry point can remain. Ask what material was removed and whether the contractor expects the camera to pass after cleaning. Avoid paying for repeated blind cleaning without a diagnostic plan.</p><h2 id=\"try-another-direction-or-access-point\">Try another direction or access point</h2><p>An upstream or downstream inspection opening may let the camera approach the stopped point from the other side. A locator can help mark the head position, but the distance is only meaningful when the starting point is recorded. If access is on another property or a shared line, establish permission and responsibility first. A second route can reveal whether the obstruction is local or part of a longer affected run.</p><h2 id=\"keep-the-network-boundary-clear\">Keep the network boundary clear</h2><p>Sydney Water’s <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">wastewater blockage information</a> explains that responsibility changes with the location of the blockage. The <a href=\"https://blockeddrainshawkesbury.com.au/services/cctv-drain-inspections\">Richmond CCTV drain inspection service</a> can document the private side and help identify where the inspected run ends. Ask for a plan or clear sketch if the line approaches a boundary. Do not assume the nearest manhole or street location identifies ownership.</p><h2 id=\"quote-the-next-step-not-a-guess\">Quote the next step, not a guess</h2><p>A useful proposal states what was actually seen, why the camera stopped, what will be cleared and how reinspection will be carried out. If excavation is recommended, ask for a located defect, access constraints and surface reinstatement. If the pipe is too compromised to jet safely, the contractor should explain that limit. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licence guidance</a> applies to regulated repair work.</p><h2 id=\"finish-with-a-usable-record\">Finish with a usable record</h2><p>After the line is cleared or repaired, request footage through the formerly unseen section where possible. The report should identify remaining limits, measured defect positions and whether flow was checked. Keep the entry point and route details for later maintenance. A statement that the camera could not pass is not a completed inspection of the whole sewer; the handover should say plainly what remains unknown.</p>",
+    "conclusion": "The stop point is a finding, but the unseen pipe is still unknown. Record the limit, clear or change access with a purpose, then reinspect.",
+    "ctaAnchor": "Richmond sewer camera inspections",
+    "ctaTail": "Tell Blocked Drains Hawkesbury where the first camera run stopped and what it showed.",
+    "check": [
+      "Camera run limit",
+      "What was visible at the stop, and how far was it from the named access point?"
+    ],
+    "id": "W08-05-3",
+    "title": "A Richmond Sewer Camera Cannot Reach the Suspected Fault: What Should Be Cleared Before Reinspection?",
+    "slug": "a-richmond-sewer-camera-cannot-reach-the-suspected-fault-what-should-be-cleared-before-reinspection",
+    "date": "2026-12-11",
+    "updatedDate": "2026-12-11",
+    "indexPath": "/blog",
+    "path": "/blog/a-richmond-sewer-camera-cannot-reach-the-suspected-fault-what-should-be-cleared-before-reinspection",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "read-the-limit-of-the-first-inspection",
+        "label": "Read the limit of the first inspection"
+      },
+      {
+        "depth": 2,
+        "id": "decide-whether-clearing-is-appropriate",
+        "label": "Decide whether clearing is appropriate"
+      },
+      {
+        "depth": 2,
+        "id": "try-another-direction-or-access-point",
+        "label": "Try another direction or access point"
+      },
+      {
+        "depth": 2,
+        "id": "keep-the-network-boundary-clear",
+        "label": "Keep the network boundary clear"
+      },
+      {
+        "depth": 2,
+        "id": "quote-the-next-step-not-a-guess",
+        "label": "Quote the next step, not a guess"
+      },
+      {
+        "depth": 2,
+        "id": "finish-with-a-usable-record",
+        "label": "Finish with a usable record"
+      }
+    ],
+    "words": 796,
+    "image": "/images/blog-w08-05-3-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
