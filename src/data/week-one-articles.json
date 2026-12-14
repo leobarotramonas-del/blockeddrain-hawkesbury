@@ -2767,5 +2767,118 @@
     "image": "/images/blog-w08-05-3-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "site": 4,
+    "category": "CCTV drain inspections",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": "blog-content/week-09/monday-5-diagram.svg",
+    "seoTitle": "Buried Sewer Inspection Opening in Windsor | Camera Access",
+    "description": "A Windsor sewer inspection opening is buried under landscaping? Learn what access evidence helps a drain camera inspection proceed.",
+    "imageAlt": "Illustrative plan for locating a buried sewer inspection opening",
+    "caption": "Illustration: identify likely access and protect the site before any opening is made.",
+    "introduction": "<p>A sewer camera cannot show a buried line if the operator cannot reach suitable access. In Windsor, an inspection opening may be covered by soil, paving or later landscaping. Do not dig at a guessed location. Gather drainage plans, photographs from earlier repairs and visible pipe features. A drainage specialist can then plan safe access and explain what portion of the line can be inspected.</p>",
+    "takeaways": [
+      "Do not excavate a suspected sewer opening by guesswork.",
+      "Collect drainage plans and earlier camera or repair records.",
+      "Photograph visible access points and affected fixtures.",
+      "Ask the operator to record the entry point and any unviewed pipe."
+    ],
+    "faqs": [
+      [
+        "Can a camera enter through a toilet?",
+        "An alternative entry may be possible, depending on the layout."
+      ],
+      [
+        "How is a buried opening located?",
+        "Plans, visible fittings and professional tracing can guide the search."
+      ],
+      [
+        "Should I remove paving first?",
+        "Wait until the access point and method are confirmed."
+      ],
+      [
+        "Does a missing opening prevent all inspection?",
+        "It may limit the view, although another entry may exist."
+      ],
+      [
+        "What records help most?",
+        "Drainage plans, previous footage and invoices with distances."
+      ],
+      [
+        "Will the camera find every defect?",
+        "Only in sections it can enter and see clearly."
+      ],
+      [
+        "What if the opening is damaged?",
+        "It may need repair before safe access."
+      ],
+      [
+        "Can the line be jetted first?",
+        "The specialist should assess access and blockage conditions first."
+      ],
+      [
+        "Who is responsible for the sewer?",
+        "Responsibility depends on fault location and the relevant boundary."
+      ],
+      [
+        "What should the report state?",
+        "Entry point, distance viewed, findings and uninspected sections."
+      ]
+    ],
+    "body": "<h2 id=\"start-with-the-drainage-history\">Start with the drainage history</h2><p>Look for a drainage diagram in property documents or an earlier plumber’s report. An invoice may state a distance from an inspection opening to a blockage, and photos may show where paving was lifted. Mark those clues on a simple sketch. Keep them separate from guesses: additions, landscaping and pipe repairs can change what is visible at ground level. Note which fixtures back up first if several are affected.</p><h2 id=\"survey-visible-access-without-opening-the-line\">Survey visible access without opening the line</h2><p>Photograph any visible inspection caps, gully points and changes in paving or soil from safe, accessible areas. Do not remove a cap when wastewater is backing up or pressure may be present. Do not dig beside services, walls or foundations because a likely point on a plan is not confirmation. Keep children and pets clear of sewage. A professional can assess an alternate access point and the safest way to uncover a fitting.</p><h2 id=\"understand-what-the-camera-can-prove\">Understand what the camera can prove</h2><p>A camera gives evidence for the section it actually travels through. Entry through a different branch may not include the suspected defect. Ask the operator to label the starting point, direction, distance and stopping point. If the line is full of water, heavily obstructed or damaged at the entry, the record may be incomplete. The report should distinguish a confirmed defect from a section that could not be seen.</p><h2 id=\"coordinate-clearing-and-access\">Coordinate clearing and access</h2><p>Clearing may be needed before a useful camera pass, but only after access and the likely route are assessed. A buried or broken cap can complicate jetting and inspection. Ask whether a localised access repair would provide a safer entry and future maintenance point. Also ask what surface will be disturbed and who reinstates it. Avoid lifting a large area of landscaping on speculation when a narrower access plan may be possible.</p><h2 id=\"get-a-locatable-record\">Get a locatable record</h2><p>The <a href=\"https://blockeddrainshawkesbury.com.au/services/cctv-drain-inspections\">Windsor CCTV drain inspection service</a> can plan an entry and document the viewed run. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> applies to regulated work. If a fault may be near the public network, <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">Sydney Water blockage guidance</a> helps frame the next contact once its location is known. Request footage showing entry, distance and junctions.</p><h2 id=\"decide-from-the-limit\">Decide from the limit</h2><p>If the camera reaches the suspected section, use the footage and location to decide whether cleaning or repair is justified. If it cannot, ask what prevented inspection and what access would let the remaining section be viewed. Keep the plan, footage and newly exposed opening location for later visits. A report saying only “inspection complete” without viewed length can create false confidence when the access was difficult to find.</p>",
+    "conclusion": "The useful outcome is mapped access and a clear record of what the camera did and did not see. That evidence helps prevent unnecessary digging.",
+    "ctaAnchor": "Windsor sewer camera inspection",
+    "ctaTail": "Share drainage plans, older footage and a photo of the suspected access area.",
+    "check": [
+      "Access record",
+      "Which opening was used, how far was viewed, and what remains unseen?"
+    ],
+    "id": "W09-05-1",
+    "title": "A Buried Sewer Inspection Opening in Windsor: How Can a Camera Inspection Proceed?",
+    "slug": "a-buried-sewer-inspection-opening-in-windsor-how-can-a-camera-inspection-proceed",
+    "date": "2026-12-14",
+    "updatedDate": "2026-12-14",
+    "indexPath": "/blog",
+    "path": "/blog/a-buried-sewer-inspection-opening-in-windsor-how-can-a-camera-inspection-proceed",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "start-with-the-drainage-history",
+        "label": "Start with the drainage history"
+      },
+      {
+        "depth": 2,
+        "id": "survey-visible-access-without-opening-the-line",
+        "label": "Survey visible access without opening the line"
+      },
+      {
+        "depth": 2,
+        "id": "understand-what-the-camera-can-prove",
+        "label": "Understand what the camera can prove"
+      },
+      {
+        "depth": 2,
+        "id": "coordinate-clearing-and-access",
+        "label": "Coordinate clearing and access"
+      },
+      {
+        "depth": 2,
+        "id": "get-a-locatable-record",
+        "label": "Get a locatable record"
+      },
+      {
+        "depth": 2,
+        "id": "decide-from-the-limit",
+        "label": "Decide from the limit"
+      }
+    ],
+    "words": 772,
+    "image": "/images/blog-w09-05-1-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
