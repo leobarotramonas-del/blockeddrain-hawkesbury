@@ -8,7 +8,19 @@ interface Props { post: (typeof posts)[number] }
 const { post } = Astro.props;
 const origin = Astro.site!.href.replace(/[/]$/,'');
 const url = new URL(post.path, origin).href;
-const related = posts.filter(p=>p.id!==post.id);
+const candidates = posts.filter(p => p.id !== post.id && p.path !== post.path);
+const byRelevance = [...candidates].sort((a, b) =>
+  Number(b.serviceURL === post.serviceURL) - Number(a.serviceURL === post.serviceURL) ||
+  Number(b.category === post.category) - Number(a.category === post.category) ||
+  new Date(b.date).getTime() - new Date(a.date).getTime()
+);
+const topicMatches = byRelevance.filter(p => p.serviceURL === post.serviceURL || p.category === post.category).slice(0, 3);
+const currentIndex = posts.findIndex(p => p.path === post.path);
+const neighbours = [1, 2, 3].map(offset => posts[(currentIndex + offset) % posts.length]);
+const related = [...topicMatches, ...neighbours, ...byRelevance]
+  .filter(p => p.id !== post.id && p.path !== post.path)
+  .filter((candidate, index, all) => all.findIndex(p => p.path === candidate.path) === index)
+  .slice(0, 6);
 const schema = [
  {'@type':'BlogPosting','@id':url+'#article',url,headline:post.title,description:post.description,inLanguage:'en-AU',datePublished:post.date,dateModified:post.updatedDate,wordCount:post.words,image:new URL(post.image,origin).href,author:{'@type':'Organization','@id':origin+'/#business',name:site.name},publisher:{'@id':origin+'/#business'},mainEntityOfPage:{'@id':url+'#webpage'}},
  {'@type':'FAQPage','@id':url+'#faq',mainEntity:post.faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}
@@ -39,7 +51,33 @@ const schema = [
    <section class="w1-author"><h2>{site.name}</h2><p>Practical local plumbing advice from {site.operator}. Call with your suburb and the symptoms to discuss the right service for your property.</p></section>
   </div></aside>
  </div>
- <aside class="w1-related"><h2>Related local guides</h2><div class="guide-grid">{related.map(p=><BlogGuideCard post={p} />)}</div></aside>
+ <aside class="w1-related" aria-labelledby="related-guides-heading">
+  <div class="w1-related-heading">
+    <h2 id="related-guides-heading">Related local guides</h2>
+    <div class="w1-related-controls" aria-label="Related guides controls">
+      <button type="button" data-related-prev aria-label="Previous related guides" aria-controls="related-guides-carousel">←</button>
+      <button type="button" data-related-next aria-label="Next related guides" aria-controls="related-guides-carousel">→</button>
+    </div>
+  </div>
+  <div class="guide-grid w1-related-track" id="related-guides-carousel" role="region" aria-roledescription="carousel" aria-label="Related local guides" tabindex="0">
+    {related.map(p=><BlogGuideCard post={p} />)}
+  </div>
+ </aside>
 </article>
 </BaseLayout>
 
+
+<script>
+  document.querySelectorAll<HTMLElement>('.w1-related').forEach((section) => {
+    const track = section.querySelector<HTMLElement>('.w1-related-track');
+    if (!track) return;
+    const move = (direction: number) => {
+      const card = track.querySelector<HTMLElement>('.guide-card');
+      if (!card) return;
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      track.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    };
+    section.querySelector('[data-related-prev]')?.addEventListener('click', () => move(-1));
+    section.querySelector('[data-related-next]')?.addEventListener('click', () => move(1));
+  });
+</script>
