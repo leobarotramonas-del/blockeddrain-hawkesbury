@@ -2880,5 +2880,123 @@
     "image": "/images/blog-w09-05-1-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "site": 4,
+    "category": "Stormwater drainage",
+    "serviceSlug": "blocked-stormwater-drains",
+    "photo": "blog-content/week-09/wednesday-5-diagram.svg",
+    "seoTitle": "Pitt Town Downpipe Discharges Beside the House | Where Should Water Go?",
+    "description": "A Pitt Town downpipe ends beside the house? Trace the approved stormwater outlet and assess the surface risk before reconnecting it.",
+    "imageAlt": "Illustration of a roof downpipe route toward an approved stormwater outlet",
+    "caption": "Illustration: the legal discharge route needs to be confirmed for the property.",
+    "introduction": "<p>A downpipe ending beside the house can concentrate roof water where it may affect soil, paving or foundations. The right destination depends on the approved stormwater plan and the property’s lawful point of discharge. In Pitt Town, we would first trace the visible pipe and records, then check the outlet before proposing a connection. A nearby pit is not automatically the correct destination.</p>",
+    "takeaways": [
+      "Record where roof water lands during rain.",
+      "Find any drainage plan and visible downstream outlet.",
+      "Keep water away from electrical or unstable areas.",
+      "Confirm the lawful discharge route before changing pipework."
+    ],
+    "faqs": [
+      [
+        "Can a downpipe empty onto the lawn?",
+        "That depends on the approved design and whether water is concentrated or causes damage."
+      ],
+      [
+        "Is the nearest pit always the outlet?",
+        "No. Its ownership, route and capacity need confirmation."
+      ],
+      [
+        "Can roof water go into the sewer?",
+        "Do not connect stormwater to wastewater; the systems serve different purposes."
+      ],
+      [
+        "How do I find the legal discharge point?",
+        "Review plans and council records, then have the route assessed."
+      ],
+      [
+        "Does a puddle prove a blocked pipe?",
+        "No. The downpipe may be disconnected or the outlet may be restricted."
+      ],
+      [
+        "Could the ground slope matter?",
+        "Yes. Surface grading can steer concentrated water toward a building."
+      ],
+      [
+        "Should I dig up the buried pipe?",
+        "Wait until its route and nearby services are located."
+      ],
+      [
+        "What should I photograph?",
+        "The downpipe end, wet area, pits and outlet during or soon after rain."
+      ],
+      [
+        "Can a plumber reconnect it?",
+        "A licensed draining professional can assess and perform regulated work."
+      ],
+      [
+        "What confirms the fix?",
+        "An agreed route to the approved outlet and a functional flow check."
+      ]
+    ],
+    "body": "<h2 id=\"watch-where-the-roof-water-actually-goes\">Watch where the roof water actually goes</h2><p>During safe wet weather, photograph the downpipe end and the direction water travels. Note whether it pools against a wall, crosses a path or moves toward a neighbour. Do not stand in floodwater or open a pit during heavy rain. Roof area and rainfall can produce more water than a small ground patch can absorb. Our concern is not the disconnected appearance alone; it is whether concentrated runoff has a controlled route away from the structure and other properties.</p><h2 id=\"locate-the-approved-destination\">Locate the approved destination</h2><p>Find the original drainage plan, renovation records and any visible kerb outlet or onsite drainage feature. A nearby pipe may serve a different roof section or may be abandoned. <a href=\"https://www.hawkesbury.nsw.gov.au/_resources/documents/plan-and-build/factsheets/Website-Factsheet-Stormwater-Management.pdf\">Hawkesbury Council’s stormwater fact sheet</a> describes lawful discharge points for development and warns against concentrating water onto a downstream property. The actual approved arrangement must be checked for this lot. Mark suspected routes on a sketch as hypotheses, not confirmed connections.</p><h2 id=\"separate-an-open-end-from-a-blocked-route\">Separate an open end from a blocked route</h2><h3 id=\"visible-disconnection\">Visible disconnection</h3><p>If the downpipe has no connected underground section, a professional needs to design and verify an appropriate route. A short extension that simply moves water a metre away may still concentrate it in the wrong place.</p><h3 id=\"buried-pipe-present\">Buried pipe present</h3><p>If the pipe enters the ground but water backs out, the question is whether the buried line or outlet is restricted. Inspection and testing may be needed before repair. Do not connect new roof area to a pipe whose destination is unknown.</p><h2 id=\"scope-the-work-around-the-property\">Scope the work around the property</h2><p>Ask for a route plan showing any pits, buried sections, the outlet and surfaces to be disturbed. Check whether there are easements, driveway crossings or shared drainage. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> requires the appropriate licence or certificate for regulated work. We would prefer a confirmed discharge path and a clear reinstatement plan before excavation; otherwise a tidy pipe at the wall can conceal an unresolved outlet problem.</p><h2 id=\"check-performance-and-keep-the-record\">Check performance and keep the record</h2><p>Once the route is repaired, ask how flow to the approved outlet was confirmed and whether any pit or junction remains accessible. Photograph the completed downpipe and retain the drainage sketch. Check the area at the next ordinary rain, without entering unsafe water. If ponding continues, record where it starts and whether the downpipe is overflowing or the surface grade is holding separate runoff. Those are different follow-up questions.</p>",
+    "conclusion": "The downpipe needs a verified destination, not merely a neat-looking extension. Mapping the approved outlet and watching the wet-weather flow makes the repair decision defensible.",
+    "ctaAnchor": "Pitt Town stormwater drainage assessment",
+    "ctaTail": "Share a rain photo and any drainage plan so the outlet route can be reviewed.",
+    "check": [
+      "Discharge route",
+      "Where does this downpipe lead, and what approved outlet serves it?"
+    ],
+    "id": "W09-05-2",
+    "title": "A Pitt Town Downpipe Discharges Beside the House: Where Should Stormwater Go?",
+    "slug": "a-pitt-town-downpipe-discharges-beside-the-house-where-should-stormwater-go",
+    "date": "2026-12-16",
+    "updatedDate": "2026-12-16",
+    "indexPath": "/blog",
+    "path": "/blog/a-pitt-town-downpipe-discharges-beside-the-house-where-should-stormwater-go",
+    "service": "/services/blocked-stormwater-drains",
+    "serviceURL": "/services/blocked-stormwater-drains",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "watch-where-the-roof-water-actually-goes",
+        "label": "Watch where the roof water actually goes"
+      },
+      {
+        "depth": 2,
+        "id": "locate-the-approved-destination",
+        "label": "Locate the approved destination"
+      },
+      {
+        "depth": 2,
+        "id": "separate-an-open-end-from-a-blocked-route",
+        "label": "Separate an open end from a blocked route"
+      },
+      {
+        "depth": 3,
+        "id": "visible-disconnection",
+        "label": "Visible disconnection"
+      },
+      {
+        "depth": 3,
+        "id": "buried-pipe-present",
+        "label": "Buried pipe present"
+      },
+      {
+        "depth": 2,
+        "id": "scope-the-work-around-the-property",
+        "label": "Scope the work around the property"
+      },
+      {
+        "depth": 2,
+        "id": "check-performance-and-keep-the-record",
+        "label": "Check performance and keep the record"
+      }
+    ],
+    "words": 752,
+    "image": "/images/blog-w09-05-2-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
